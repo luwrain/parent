@@ -59,7 +59,7 @@ ext.libraries = [
 
 
 h2: [
-    "com.h2database:h2-mvstore:2.3.232"
+    "com.h2database:h2-mvstore:2.4.240"
 ],
 
   mcp: [
@@ -281,6 +281,7 @@ tasks.register('distJavadoc', Javadoc) {
     'bookdoc/bookdoc/src/main/java',
     'reader/reader/src/main/java',
     'studio/src/main/java')
+  exclude '**/spec.md'
   destinationDir = file("$buildDir/release/javadoc")
   options.addStringOption('-ignore-source-errors', '-quiet')
   options.addBooleanOption('Xdoclint:none', true)
@@ -321,3 +322,4 @@ allprojects {
         }
     }
 }
+
