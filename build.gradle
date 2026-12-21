@@ -13,7 +13,8 @@ allprojects {
   }
   repositories {
     maven { url "https://download.luwrain.org/maven2/" }
-    maven { url 'https://mvn-mirror.gitverse.ru' }
+ /* maven { url 'https://mvn-mirror.gitverse.ru' } */
+    mavenCentral()
   }
 }
 
@@ -27,21 +28,20 @@ ext.mavenDestRepo = 'file:///out/_tmp/maven2'
 
 ext.libraries = [
   base: [
-    "com.google.code.gson:gson:2.8.5",
-    "com.google.auto.service:auto-service:1.1.1",
-    "org.apache.logging.log4j:log4j-core:2.17.2",
+    'com.google.code.gson:gson:2.13.2',
+    'com.google.auto.service:auto-service:1.1.1',
+    'org.apache.logging.log4j:log4j-core:2.17.2',
     'org.apache.tika:tika-core:2.9.2',
-    "org.jsoup:jsoup:1.13.1",
-    "org.codehaus.groovy:groovy:2.5.23",
-'dev.langchain4j:langchain4j:0.31.0',
-'dev.langchain4j:langchain4j-open-ai:0.31.0'
-
-//    "org.luwrain:luwrain-inlandes:0.5.2"
+    'org.jsoup:jsoup:1.13.1',
+    'org.codehaus.groovy:groovy:2.5.23',
+     "dev.langchain4j:langchain4j:1.16.1",
+        "dev.langchain4j:langchain4j-http-client-jdk:1.16.1",
+    "dev.langchain4j:langchain4j-open-ai:1.16.1",
+    'org.apache.commons:commons-compress:1.23.0',
+    'org.apache.commons:commons-vfs2:2.10.0'
   ],
 
   apacheBase: [
-    "org.apache.commons:commons-compress:1.23.0",
-    "org.apache.commons:commons-vfs2:2.10.0",
   ],
 
   graalvm: [
